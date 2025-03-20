@@ -4,4 +4,4 @@ To support Thales test ID cards in an application that uses ID card authenticati
 
 The recommended approach is to use a truststore file to load the CA certificate as demonstrated in the [example application](https://github.com/web-eid/web-eid-spring-boot-example/blob/main/src/main/java/eu/webeid/example/config/ValidationConfiguration.java#L103). Alternatively, you can use the [`eu.webeid.security.certificate.CertificateLoader`](https://github.com/web-eid/web-eid-authtoken-validation-java/blob/main/src/main/java/eu/webeid/security/certificate/CertificateLoader.java#L41) helper class to load it from resources.
 
-All trusted certificates, including the new one, must be provided as arguments to `AuthTokenValidatorBuilder().withTrustedCertificateAuthorities()`.
+All trusted certificates, including the new one, must be provided as arguments to [`AuthTokenValidatorBuilder().withTrustedCertificateAuthorities()`](https://github.com/web-eid/web-eid-authtoken-validation-java?tab=readme-ov-file#5-configure-the-authentication-token-validator).
