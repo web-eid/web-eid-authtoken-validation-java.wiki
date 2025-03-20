@@ -6,5 +6,5 @@ The recommended approach is to use a truststore file to load the CA certificate 
 
 All trusted certificates, including the new one loaded from `TestESTEID2025.crt`, must be provided as arguments to [`AuthTokenValidatorBuilder().withTrustedCertificateAuthorities()`](https://github.com/web-eid/web-eid-authtoken-validation-java?tab=readme-ov-file#5-configure-the-authentication-token-validator).
 
-Here is the pull request that adds `TestESTEID2025.crt` to trusted certificates in the dev profile in the example application: https://github.com/web-eid/web-eid-spring-boot-example/pull/59.  
+Here is the example application pull request that adds `TestESTEID2025.crt` to trusted certificates in the dev profile: https://github.com/web-eid/web-eid-spring-boot-example/pull/59.  
 Note that the example application automatically loads all certificates from the respective resources directory.
