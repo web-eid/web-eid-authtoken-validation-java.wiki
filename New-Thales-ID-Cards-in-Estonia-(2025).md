@@ -1,2 +1,3 @@
 Starting in November 2025, Thales will replace IDEMIA as the producer of Estonia’s ID cards. The trust services for the new Thales ID cards will be provided by Zetes. Starting in March 2025, Thales test cards will be available to e-service providers for testing ID-card authentication and digital signing solutions.
 
+To support Thales test ID cards in an application that uses ID card authentication with Web eID, you must add the `TestESTEID2025.crt` certificate to the list of trusted intermediate certificate authorities. The `TestESTEID2025.crt` certificate is available here: https://installer.id.ee/media/id2025/Ubuntu/.
